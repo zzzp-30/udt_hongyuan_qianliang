@@ -1,0 +1,21 @@
+# Syncthing
+.stfolder
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# vnpy 的数据和配置
+udt_hongyuan_qianliang/data/log
+udt_hongyuan_qianliang/data/ctp
+udt_hongyuan_qianliang/data/tts
+
+# Log
+*.log
